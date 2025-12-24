@@ -1,0 +1,5 @@
+{
+  "name": "Blind Paint Jumper",
+  "description": "A platformer game where the world is invisible. You must die to splatter paint and reveal the hidden map.",
+  "requestFramePermissions": []
+}
